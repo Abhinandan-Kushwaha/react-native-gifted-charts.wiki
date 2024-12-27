@@ -6,6 +6,8 @@ Soon, the community expressed a clear desire to extend the library's compatibili
 
 To leverage the existing infrastructure and logic from _react-native-gifted-charts_, I abstracted the mathematical and logical components into a separate library named [gifted-charts-core](https://www.npmjs.com/package/gifted-charts-core). This core functionality could now serve both React and React Native environments. Additionally, I ensured that the code for rendering charts on the web should be the same as that of mobile applications.
 
+![Gifted charts architecture](https://github.com/Abhinandan-Kushwaha/react-native-gifted-charts/blob/master/docs/dev/gifted-charts-architecture.drawio.svg)
+
 Gifted Charts thus became the pioneering charting library capable of rendering native charts for both mobile and web platforms _**using identical code**_. Primarily designed for mobile applications, it guarantees uncompromised quality and smoothness in chart rendering on mobile devices.
 
 Currently, the web framework, [React Gifted Charts](https://www.npmjs.com/package/react-gifted-charts), is available as a beta release. I would suggest against using React Gifted Charts for web applications **unless** it is complemented by a mobile app or with future mobile integration plans. Superior charting libraries exist for web development. Gifted Charts shines brightest in mobile projects or endeavours spanning both mobile and web platforms.
