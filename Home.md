@@ -8,5 +8,6 @@
 * [PieChart and DonutChart props](https://github.com/Abhinandan-Kushwaha/react-native-gifted-charts/blob/master/docs/PieChart/PieChartProps.md)
 * [Population Pyramid props](https://github.com/Abhinandan-Kushwaha/react-native-gifted-charts/blob/master/docs/PopulationPyramid/PopulationPyramid.md)
 
+### [Dev docs](https://github.com/Abhinandan-Kushwaha/react-native-gifted-charts/blob/master/docs/dev/index.md)
 ### [Release Notes](https://github.com/Abhinandan-Kushwaha/react-native-gifted-charts/blob/master/release-notes/release-notes.md)
 ### [Gifted charts diaries (notes from the author)](https://github.com/Abhinandan-Kushwaha/react-native-gifted-charts/wiki/Gifted-charts-diaries-(notes-from-the-author))
